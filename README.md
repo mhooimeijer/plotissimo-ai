@@ -11,7 +11,7 @@ This is Plotissimo 1.0.0. The skill is made from Plotissimo's public documentati
 
 - **Claude** (claude.ai and the Claude app): download `plotissimo-plugin.zip` from this repository, then in Claude go to
   Customize > Plugins > Add > Upload plugin and choose it.
-- **Claude Code**: copy `skills/plotissimo` into your project's `.claude/skills/`.
+- **Claude Code**: `/plugin install plotissimo --marketplace mhooimeijer/plotissimo-ai`
 
 ## Contents
 
@@ -22,6 +22,6 @@ This is Plotissimo 1.0.0. The skill is made from Plotissimo's public documentati
 
 ## Licence
 
-Plotissimo is commercial software by N2 Management B.V. Without a licence key the charts work fully but show a small
+This skill is MIT licensed (see `LICENSE`). Plotissimo itself is commercial software by N2 Management B.V. Without a licence key the charts work fully but show a small
 watermark; on `localhost` and in a page opened from disk there is none. Licences: https://www.plotissimo.com/buy.html.
 Questions: support@plotissimo.com.

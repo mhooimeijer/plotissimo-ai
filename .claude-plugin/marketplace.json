@@ -1,0 +1,14 @@
+{
+  "name": "plotissimo",
+  "owner": {
+    "name": "N2 Management B.V.",
+    "email": "support@plotissimo.com"
+  },
+  "plugins": [
+    {
+      "name": "plotissimo",
+      "description": "Make charts with the Plotissimo JavaScript charting library: the right chart for your data, as a complete page or as code for your project",
+      "source": "./"
+    }
+  ]
+}
