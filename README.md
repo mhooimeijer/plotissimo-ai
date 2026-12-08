@@ -9,16 +9,16 @@ This is Plotissimo 1.0.0. The skill is made from Plotissimo's public documentati
 
 ## Install
 
-- **Claude** (claude.ai and the Claude app): download `plotissimo-plugin.zip` from this repository, then in Claude go to
-  Customize > Plugins > Add > Upload plugin and choose it.
+- **Claude** (claude.ai and the Claude app): go to Customize > Plugins > Add > Add marketplace > Add from a repository,
+  enter `mhooimeijer/plotissimo-ai` and install **plotissimo**.
 - **Claude Code**: `/plugin install plotissimo --marketplace mhooimeijer/plotissimo-ai`
 
 ## Contents
 
 - `skills/plotissimo/SKILL.md`: how to write Plotissimo code, and how to work in a chat.
-- `skills/plotissimo/references/llms-full.txt`: the user guide, the FAQ and the design principles.
+- `skills/plotissimo/references/`: the user guide (one file per chapter), the FAQ, AI-assisted development and the
+  design principles.
 - `.claude-plugin/plugin.json`: the plugin manifest for Claude.
-- `plotissimo-plugin.zip`: the manifest and the skill as one file, for uploading to Claude.
 
 ## Licence
 

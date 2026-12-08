@@ -9,10 +9,35 @@ description: Make charts with the JavaScript charting library Plotissimo - line,
 
 This skill is often used in a chat without a project. Then:
 
-- **The documentation is in this skill:** `references/llms-full.txt` holds the user guide, the FAQ and the design
-  principles. It is long: search it for the heading of the topic (e.g. `### Gantt`, `## 7. Axes`,
-  `### Live data`) and read that section, rather than reading the whole file. Wherever the rules below mention
-  `node_modules/plotissimo/dist/llms-full.txt` or `plotissimo.d.ts`, use this file.
+- **The documentation is in this skill,** in `references/`: the user guide one chapter per file, the FAQ, the page on
+  AI-assisted development and the design principles. Read the file for the topic (search it for a heading such as
+  `### Gantt` or `### Live data`) rather than all of them. Wherever the rules below mention
+  `node_modules/plotissimo/dist/llms-full.txt` or `plotissimo.d.ts`, use these files:
+
+  - `references/guide-01-installation.md`: User guide, 1. Installation
+  - `references/guide-02-your-first-chart.md`: User guide, 2. Your first chart
+  - `references/guide-03-chart-types.md`: User guide, 3. Chart types
+  - `references/guide-04-chart-options.md`: User guide, 4. Chart options
+  - `references/guide-05-title.md`: User guide, 5. Title
+  - `references/guide-06-legend.md`: User guide, 6. Legend
+  - `references/guide-07-axes.md`: User guide, 7. Axes
+  - `references/guide-08-scales.md`: User guide, 8. Scales
+  - `references/guide-09-plot-area-grid-zones-and-reference-lines.md`: User guide, 9. Plot area: grid, zones and reference lines
+  - `references/guide-10-series.md`: User guide, 10. Series
+  - `references/guide-11-gantt-chart.md`: User guide, 11. Gantt chart
+  - `references/guide-12-changing-a-chart-after-drawing.md`: User guide, 12. Changing a chart after drawing
+  - `references/guide-13-events.md`: User guide, 13. Events
+  - `references/guide-14-popups.md`: User guide, 14. Popups
+  - `references/guide-15-themes-and-styling.md`: User guide, 15. Themes and styling
+  - `references/guide-16-accessibility.md`: User guide, 16. Accessibility
+  - `references/guide-17-export-png-and-svg.md`: User guide, 17. Export: PNG and SVG
+  - `references/guide-18-spacing-values.md`: User guide, 18. Spacing values
+  - `references/guide-19-troubleshooting.md`: User guide, 19. Troubleshooting
+  - `references/guide-20-building-blocks.md`: User guide, 20. Building blocks
+  - `references/guide-21-frameworks.md`: User guide, 21. Frameworks
+  - `references/faq.md`: FAQ
+  - `references/ai.md`: AI-assisted development with Plotissimo
+  - `references/design-principles.md`: Design principles
 - **Give a complete page** the user can save and open: one HTML file that loads the library from the package on
   jsDelivr, with the chart code in a `<script>` at the end of the body:
 
