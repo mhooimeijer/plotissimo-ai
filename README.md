@@ -22,6 +22,7 @@ This is Plotissimo 1.0.0. The skill is made from Plotissimo's public documentati
 
 ## Licence
 
-This skill is MIT licensed (see `LICENSE`). Plotissimo itself is commercial software by N2 Management B.V. Without a licence key the charts work fully but show a small
+The files in this repository, the skill and its documentation, are MIT licensed (see `LICENSE`). The licence does
+not cover the Plotissimo library itself, which is commercial software by N2 Management B.V. Without a licence key the charts work fully but show a small
 watermark; on `localhost` and in a page opened from disk there is none. Licences: https://www.plotissimo.com/buy.html.
 Questions: support@plotissimo.com.
